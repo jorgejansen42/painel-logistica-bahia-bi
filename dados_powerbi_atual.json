@@ -1,5 +1,5 @@
 {
-  "data_atualizacao": "05/12/2026 11:08",
+  "data_atualizacao": "05/12/2026 12:43",
   "cidades_mapa_calor": [
     {
       "cidade": "Salvador",
@@ -7,12 +7,12 @@
       "territorio_identidade": "Metropolitano de Salvador",
       "latitude": -12.9714,
       "longitude": -38.5014,
-      "temperatura_c": 29.3,
-      "chuva_mm": 0.1,
-      "vento_kmh": 16.9,
+      "temperatura_c": 29.4,
+      "chuva_mm": 0.05,
+      "vento_kmh": 16.4,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-324 / BA-099",
-      "resumo_cartao_cidade": "Clima estável com ventos moderados. Tráfego urbano dentro da normalidade."
+      "resumo_cartao_cidade": "Clima estável com ventos moderados. Tráfego urbano fluido na saída da capital."
     },
     {
       "cidade": "Feira de Santana",
@@ -20,12 +20,12 @@
       "territorio_identidade": "Portal do Sertão",
       "latitude": -12.2664,
       "longitude": -38.9663,
-      "temperatura_c": 30.7,
-      "chuva_mm": 0.1,
-      "vento_kmh": 16.3,
+      "temperatura_c": 31.8,
+      "chuva_mm": 0.05,
+      "vento_kmh": 17.9,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-324 / BR-116 / BR-101",
-      "resumo_cartao_cidade": "Temperatura elevada, fluxo intenso de veículos pesados no entroncamento."
+      "resumo_cartao_cidade": "Temperatura elevada. Fluxo intenso de veículos pesados no entroncamento rodoviário."
     },
     {
       "cidade": "Serrinha",
@@ -33,12 +33,12 @@
       "territorio_identidade": "Território do Sisal",
       "latitude": -11.6642,
       "longitude": -39.0075,
-      "temperatura_c": 31.9,
-      "chuva_mm": 0.08,
-      "vento_kmh": 16.3,
+      "temperatura_c": 32.7,
+      "chuva_mm": 0.0,
+      "vento_kmh": 15.7,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-116 / BA-409",
-      "resumo_cartao_cidade": "Calor intenso, condições de visibilidade boas para transporte rodoviário."
+      "resumo_cartao_cidade": "Condições climáticas secas e estáveis. Tráfego normal na região do Sisal."
     },
     {
       "cidade": "Juazeiro",
@@ -46,12 +46,12 @@
       "territorio_identidade": "Sertão do São Francisco",
       "latitude": -9.4167,
       "longitude": -40.5033,
-      "temperatura_c": 32.4,
+      "temperatura_c": 34.6,
       "chuva_mm": 0.0,
-      "vento_kmh": 17.2,
+      "vento_kmh": 17.0,
       "nivel_risco": "Atenção",
       "rodovia_eixo": "BR-407 / BR-235",
-      "resumo_cartao_cidade": "Altas temperaturas exigem atenção com pneus e sistemas de refrigeração."
+      "resumo_cartao_cidade": "Calor intenso. Atenção à fadiga dos motoristas devido às altas temperaturas."
     },
     {
       "cidade": "Barreiras",
@@ -59,12 +59,12 @@
       "territorio_identidade": "Bacia do Rio Grande",
       "latitude": -12.1439,
       "longitude": -44.9969,
-      "temperatura_c": 32.2,
-      "chuva_mm": 0.0,
-      "vento_kmh": 12.0,
+      "temperatura_c": 33.1,
+      "chuva_mm": 0.03,
+      "vento_kmh": 9.1,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-242 / BR-135",
-      "resumo_cartao_cidade": "Tempo seco e quente, tráfego de escoamento de grãos estável."
+      "resumo_cartao_cidade": "Tempo quente e seco. Operações logísticas de grãos seguem sem interrupções."
     },
     {
       "cidade": "Bom Jesus da Lapa",
@@ -72,12 +72,12 @@
       "territorio_identidade": "Velho Chico (Médio São Francisco)",
       "latitude": -13.255,
       "longitude": -43.4181,
-      "temperatura_c": 32.0,
+      "temperatura_c": 33.4,
       "chuva_mm": 0.0,
-      "vento_kmh": 10.4,
+      "vento_kmh": 8.7,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-349 / BA-160",
-      "resumo_cartao_cidade": "Condições climáticas estáveis, sem restrições de tráfego."
+      "resumo_cartao_cidade": "Clima quente. Tráfego local tranquilo nas vias de acesso ao rio."
     },
     {
       "cidade": "Seabra",
@@ -85,12 +85,12 @@
       "territorio_identidade": "Chapada Diamantina",
       "latitude": -12.4186,
       "longitude": -41.7719,
-      "temperatura_c": 26.0,
-      "chuva_mm": 0.13,
-      "vento_kmh": 20.5,
-      "nivel_risco": "Atenção",
+      "temperatura_c": 27.6,
+      "chuva_mm": 0.05,
+      "vento_kmh": 18.8,
+      "nivel_risco": "Normal",
       "rodovia_eixo": "BR-242",
-      "resumo_cartao_cidade": "Ventos fortes na região serrana, atenção redobrada em curvas."
+      "resumo_cartao_cidade": "Temperatura amena e ventos fortes. Atenção à visibilidade em trechos de serra."
     },
     {
       "cidade": "Vitória da Conquista",
@@ -98,12 +98,12 @@
       "territorio_identidade": "Sudoeste Baiano",
       "latitude": -14.8619,
       "longitude": -40.8442,
-      "temperatura_c": 27.1,
+      "temperatura_c": 28.3,
       "chuva_mm": 0.0,
-      "vento_kmh": 13.5,
+      "vento_kmh": 13.1,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-116 / BA-262",
-      "resumo_cartao_cidade": "Clima ameno, tráfego intenso na BR-116 sem intercorrências."
+      "resumo_cartao_cidade": "Condições climáticas favoráveis. Tráfego intenso na BR-116 sem incidentes."
     },
     {
       "cidade": "Valença",
@@ -111,12 +111,12 @@
       "territorio_identidade": "Costa do Dendê",
       "latitude": -13.3703,
       "longitude": -39.0731,
-      "temperatura_c": 31.3,
+      "temperatura_c": 31.2,
       "chuva_mm": 0.0,
-      "vento_kmh": 12.6,
+      "vento_kmh": 15.2,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BA-001 / BR-101",
-      "resumo_cartao_cidade": "Calor forte, fluxo de veículos de carga e turismo moderado."
+      "resumo_cartao_cidade": "Tempo quente. Fluxo de veículos de carga e turismo dentro da normalidade."
     },
     {
       "cidade": "Ilhéus",
@@ -124,12 +124,12 @@
       "territorio_identidade": "Litoral Sul (Costa do Cacau)",
       "latitude": -14.7935,
       "longitude": -39.0464,
-      "temperatura_c": 29.2,
+      "temperatura_c": 29.0,
       "chuva_mm": 0.03,
-      "vento_kmh": 11.7,
+      "vento_kmh": 12.9,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-415 / BA-001",
-      "resumo_cartao_cidade": "Tempo estável, tráfego normal nas rodovias de acesso ao porto."
+      "resumo_cartao_cidade": "Clima estável. Tráfego normal nas rodovias de escoamento de cacau."
     },
     {
       "cidade": "Porto Seguro",
@@ -137,12 +137,12 @@
       "territorio_identidade": "Costa do Descobrimento",
       "latitude": -16.4435,
       "longitude": -39.0643,
-      "temperatura_c": 26.8,
-      "chuva_mm": 0.3,
-      "vento_kmh": 17.3,
+      "temperatura_c": 25.6,
+      "chuva_mm": 0.52,
+      "vento_kmh": 18.1,
       "nivel_risco": "Atenção",
       "rodovia_eixo": "BR-367 / BR-101",
-      "resumo_cartao_cidade": "Pancadas isoladas de chuva, pista úmida em alguns trechos."
+      "resumo_cartao_cidade": "Pancadas de chuva leve. Atenção à pista molhada em trechos sinuosos."
     },
     {
       "cidade": "Teixeira de Freitas",
@@ -150,12 +150,12 @@
       "territorio_identidade": "Extremo Sul",
       "latitude": -17.5399,
       "longitude": -39.7419,
-      "temperatura_c": 24.0,
-      "chuva_mm": 0.33,
-      "vento_kmh": 11.3,
-      "nivel_risco": "Atenção",
+      "temperatura_c": 25.5,
+      "chuva_mm": 0.03,
+      "vento_kmh": 15.7,
+      "nivel_risco": "Normal",
       "rodovia_eixo": "BR-101 / BA-290",
-      "resumo_cartao_cidade": "Clima mais fresco com umidade, atenção à sinalização na BR-101."
+      "resumo_cartao_cidade": "Clima ameno. Tráfego de veículos pesados intenso na BR-101."
     },
     {
       "cidade": "Camaçari",
@@ -163,12 +163,12 @@
       "territorio_identidade": "Metropolitano de Salvador",
       "latitude": -12.6996,
       "longitude": -38.3263,
-      "temperatura_c": 30.5,
-      "chuva_mm": 0.05,
-      "vento_kmh": 13.9,
+      "temperatura_c": 30.7,
+      "chuva_mm": 0.0,
+      "vento_kmh": 15.1,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BA-093 / BA-099",
-      "resumo_cartao_cidade": "Fluxo industrial intenso, condições climáticas favoráveis."
+      "resumo_cartao_cidade": "Tempo seco. Fluxo industrial intenso nas vias de acesso ao polo."
     },
     {
       "cidade": "Alagoinhas",
@@ -176,12 +176,12 @@
       "territorio_identidade": "Litoral Norte e Agreste Baiano",
       "latitude": -12.1336,
       "longitude": -38.4192,
-      "temperatura_c": 31.3,
-      "chuva_mm": 0.05,
-      "vento_kmh": 14.8,
+      "temperatura_c": 32.4,
+      "chuva_mm": 0.0,
+      "vento_kmh": 16.8,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-101 / BR-110",
-      "resumo_cartao_cidade": "Calor, tráfego de veículos pesados dentro da normalidade."
+      "resumo_cartao_cidade": "Calor moderado. Tráfego fluido nos entroncamentos rodoviários."
     },
     {
       "cidade": "Santo Antônio de Jesus",
@@ -189,12 +189,12 @@
       "territorio_identidade": "Recôncavo",
       "latitude": -12.9689,
       "longitude": -39.2614,
-      "temperatura_c": 28.9,
-      "chuva_mm": 0.03,
-      "vento_kmh": 14.5,
+      "temperatura_c": 29.9,
+      "chuva_mm": 0.0,
+      "vento_kmh": 17.1,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-101 / BA-046",
-      "resumo_cartao_cidade": "Tempo bom, tráfego intenso na BR-101 sem retenções críticas."
+      "resumo_cartao_cidade": "Condições climáticas estáveis. Tráfego intenso na BR-101."
     },
     {
       "cidade": "Jequié",
@@ -202,12 +202,12 @@
       "territorio_identidade": "Médio Rio de Contas",
       "latitude": -13.8578,
       "longitude": -40.0836,
-      "temperatura_c": 32.4,
+      "temperatura_c": 34.2,
       "chuva_mm": 0.0,
-      "vento_kmh": 12.7,
+      "vento_kmh": 13.3,
       "nivel_risco": "Atenção",
       "rodovia_eixo": "BR-116 / BR-330",
-      "resumo_cartao_cidade": "Calor extremo, atenção à fadiga dos motoristas no trecho da BR-116."
+      "resumo_cartao_cidade": "Calor forte. Atenção redobrada para motoristas em trânsito na BR-116."
     },
     {
       "cidade": "Itabuna",
@@ -215,12 +215,12 @@
       "territorio_identidade": "Litoral Sul (Costa do Cacau)",
       "latitude": -14.7876,
       "longitude": -39.2781,
-      "temperatura_c": 30.5,
-      "chuva_mm": 0.03,
-      "vento_kmh": 7.4,
+      "temperatura_c": 31.0,
+      "chuva_mm": 0.05,
+      "vento_kmh": 8.3,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-101 / BR-415",
-      "resumo_cartao_cidade": "Condições climáticas estáveis, tráfego fluindo bem."
+      "resumo_cartao_cidade": "Tempo quente. Tráfego urbano e rodoviário dentro da normalidade."
     },
     {
       "cidade": "Eunápolis",
@@ -228,12 +228,12 @@
       "territorio_identidade": "Costa do Descobrimento",
       "latitude": -16.3716,
       "longitude": -39.5821,
-      "temperatura_c": 26.7,
-      "chuva_mm": 0.0,
-      "vento_kmh": 18.9,
+      "temperatura_c": 27.5,
+      "chuva_mm": 0.1,
+      "vento_kmh": 19.2,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-101 / BR-367",
-      "resumo_cartao_cidade": "Ventos moderados, tráfego intenso de carga na BR-101."
+      "resumo_cartao_cidade": "Clima estável com ventos. Tráfego normal na BR-101."
     },
     {
       "cidade": "Luís Eduardo Magalhães",
@@ -241,12 +241,12 @@
       "territorio_identidade": "Bacia do Rio Grande",
       "latitude": -12.0967,
       "longitude": -45.7867,
-      "temperatura_c": 29.3,
+      "temperatura_c": 29.5,
       "chuva_mm": 0.0,
-      "vento_kmh": 12.4,
+      "vento_kmh": 11.8,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-242 / BR-020",
-      "resumo_cartao_cidade": "Tempo seco, fluxo de escoamento agrícola intenso."
+      "resumo_cartao_cidade": "Tempo seco. Operações logísticas de escoamento de safra em ritmo normal."
     },
     {
       "cidade": "Guanambi",
@@ -254,12 +254,12 @@
       "territorio_identidade": "Sertão Produtivo",
       "latitude": -14.2233,
       "longitude": -42.7814,
-      "temperatura_c": 31.4,
+      "temperatura_c": 32.9,
       "chuva_mm": 0.0,
-      "vento_kmh": 18.0,
+      "vento_kmh": 16.9,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-030 / BR-122",
-      "resumo_cartao_cidade": "Calor, condições de rodovia estáveis."
+      "resumo_cartao_cidade": "Calor intenso. Tráfego rodoviário sem intercorrências."
     },
     {
       "cidade": "Jacobina",
@@ -267,12 +267,12 @@
       "territorio_identidade": "Piemonte da Diamantina",
       "latitude": -11.1806,
       "longitude": -40.5183,
-      "temperatura_c": 29.7,
+      "temperatura_c": 31.3,
       "chuva_mm": 0.0,
-      "vento_kmh": 15.6,
+      "vento_kmh": 15.4,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-324",
-      "resumo_cartao_cidade": "Tempo estável, tráfego normal na BR-324."
+      "resumo_cartao_cidade": "Clima quente. Tráfego normal na região mineradora."
     },
     {
       "cidade": "Senhor do Bonfim",
@@ -280,12 +280,12 @@
       "territorio_identidade": "Piemonte Norte do Itapicuru",
       "latitude": -10.4614,
       "longitude": -40.1894,
-      "temperatura_c": 30.3,
+      "temperatura_c": 31.3,
       "chuva_mm": 0.0,
-      "vento_kmh": 18.6,
+      "vento_kmh": 16.4,
       "nivel_risco": "Normal",
       "rodovia_eixo": "BR-407",
-      "resumo_cartao_cidade": "Ventos moderados, tráfego sem restrições."
+      "resumo_cartao_cidade": "Tempo quente. Fluxo de veículos de carga na BR-407 estável."
     },
     {
       "cidade": "Irecê",
@@ -293,12 +293,12 @@
       "territorio_identidade": "Irecê",
       "latitude": -11.3042,
       "longitude": -41.8558,
-      "temperatura_c": 32.1,
+      "temperatura_c": 33.8,
       "chuva_mm": 0.0,
-      "vento_kmh": 16.1,
-      "nivel_risco": "Normal",
+      "vento_kmh": 12.7,
+      "nivel_risco": "Atenção",
       "rodovia_eixo": "BA-052",
-      "resumo_cartao_cidade": "Calor intenso, tráfego local dentro da normalidade."
+      "resumo_cartao_cidade": "Calor forte. Atenção à fadiga em longos trechos da BA-052."
     },
     {
       "cidade": "Paulo Afonso",
@@ -306,12 +306,12 @@
       "territorio_identidade": "Itaparica",
       "latitude": -9.4061,
       "longitude": -38.2219,
-      "temperatura_c": 32.3,
+      "temperatura_c": 33.5,
       "chuva_mm": 0.0,
-      "vento_kmh": 19.0,
-      "nivel_risco": "Normal",
+      "vento_kmh": 20.9,
+      "nivel_risco": "Atenção",
       "rodovia_eixo": "BR-110 / BA-210",
-      "resumo_cartao_cidade": "Calor e ventos, tráfego normal na região."
+      "resumo_cartao_cidade": "Calor e ventos fortes. Atenção à estabilidade de veículos de carga alta."
     }
   ],
   "detalhamento_rodovias": [
@@ -321,53 +321,53 @@
       "trecho_cidade": "Salvador - Feira de Santana",
       "categoria": "Tráfego Intenso",
       "severidade": "Média",
-      "situacao_detalhada": "Fluxo de veículos pesados elevado devido ao horário comercial.",
+      "situacao_detalhada": "Fluxo intenso de veículos pesados e leves entre a capital e o Portal do Sertão.",
       "diretriz_motorista": "Manter distância de segurança e atenção a frenagens bruscas."
     },
     {
       "rodovia": "BR-116",
       "territorio_identidade": "Sudoeste Baiano",
-      "trecho_cidade": "Vitória da Conquista",
-      "categoria": "Clima",
-      "severidade": "Baixa",
-      "situacao_detalhada": "Calor intenso afetando a fadiga do condutor.",
-      "diretriz_motorista": "Realizar pausas obrigatórias para hidratação."
+      "trecho_cidade": "Vitória da Conquista - Jequié",
+      "categoria": "Tráfego Intenso",
+      "severidade": "Média",
+      "situacao_detalhada": "Volume elevado de carretas em trecho de serra.",
+      "diretriz_motorista": "Utilizar freio motor em descidas e evitar ultrapassagens arriscadas."
     },
     {
       "rodovia": "BR-101",
       "territorio_identidade": "Extremo Sul",
-      "trecho_cidade": "Teixeira de Freitas",
+      "trecho_cidade": "Teixeira de Freitas - Eunápolis",
       "categoria": "Clima",
-      "severidade": "Média",
-      "situacao_detalhada": "Pista com umidade residual devido a chuvas isoladas.",
-      "diretriz_motorista": "Reduzir velocidade em curvas e trechos sinuosos."
+      "severidade": "Baixa",
+      "situacao_detalhada": "Pancadas de chuva isoladas reduzindo levemente a visibilidade.",
+      "diretriz_motorista": "Reduzir velocidade e acender faróis baixos."
     },
     {
       "rodovia": "BR-242",
-      "territorio_identidade": "Chapada Diamantina",
-      "trecho_cidade": "Seabra",
-      "categoria": "Clima",
-      "severidade": "Média",
-      "situacao_detalhada": "Ventos laterais fortes na região serrana.",
-      "diretriz_motorista": "Atenção redobrada para veículos de carga alta."
+      "territorio_identidade": "Bacia do Rio Grande",
+      "trecho_cidade": "Barreiras - LEM",
+      "categoria": "Tráfego Intenso",
+      "severidade": "Baixa",
+      "situacao_detalhada": "Fluxo constante de veículos de carga agrícola.",
+      "diretriz_motorista": "Manter velocidade constante e atenção aos pontos de conversão."
     },
     {
       "rodovia": "BR-407",
       "territorio_identidade": "Sertão do São Francisco",
-      "trecho_cidade": "Juazeiro",
+      "trecho_cidade": "Juazeiro - Senhor do Bonfim",
       "categoria": "Clima",
       "severidade": "Média",
-      "situacao_detalhada": "Temperaturas elevadas impactando a pressão dos pneus.",
-      "diretriz_motorista": "Verificar calibragem dos pneus em postos de parada."
+      "situacao_detalhada": "Altas temperaturas afetando a performance dos pneus.",
+      "diretriz_motorista": "Verificar calibragem e temperatura dos pneus em paradas obrigatórias."
     },
     {
       "rodovia": "BR-367",
       "territorio_identidade": "Costa do Descobrimento",
-      "trecho_cidade": "Porto Seguro",
+      "trecho_cidade": "Porto Seguro - Eunápolis",
       "categoria": "Clima",
-      "severidade": "Baixa",
-      "situacao_detalhada": "Nebulosidade com pancadas de chuva leve.",
-      "diretriz_motorista": "Manter faróis baixos acesos."
+      "severidade": "Média",
+      "situacao_detalhada": "Pista molhada devido a chuvas recentes.",
+      "diretriz_motorista": "Atenção redobrada em curvas sinuosas."
     },
     {
       "rodovia": "BR-349",
@@ -375,35 +375,35 @@
       "trecho_cidade": "Bom Jesus da Lapa",
       "categoria": "Tráfego Intenso",
       "severidade": "Baixa",
-      "situacao_detalhada": "Fluxo normal de veículos de passeio e carga.",
-      "diretriz_motorista": "Seguir velocidade regulamentada."
+      "situacao_detalhada": "Tráfego local intenso devido a atividades regionais.",
+      "diretriz_motorista": "Respeitar sinalização urbana e de trânsito local."
     },
     {
       "rodovia": "BR-030",
       "territorio_identidade": "Sertão Produtivo",
       "trecho_cidade": "Guanambi",
-      "categoria": "Fiscalização",
+      "categoria": "Tráfego Intenso",
       "severidade": "Baixa",
-      "situacao_detalhada": "Operação de rotina da PRF no trecho.",
-      "diretriz_motorista": "Portar documentação obrigatória atualizada."
+      "situacao_detalhada": "Fluxo normal de veículos de carga.",
+      "diretriz_motorista": "Manter atenção à sinalização de acostamento."
     },
     {
       "rodovia": "BR-110",
       "territorio_identidade": "Itaparica",
       "trecho_cidade": "Paulo Afonso",
       "categoria": "Clima",
-      "severidade": "Baixa",
-      "situacao_detalhada": "Ventos fortes na região da ponte.",
-      "diretriz_motorista": "Reduzir velocidade ao atravessar pontes."
+      "severidade": "Média",
+      "situacao_detalhada": "Ventos fortes impactando a estabilidade de veículos altos.",
+      "diretriz_motorista": "Reduzir velocidade e manter as duas mãos no volante."
     },
     {
       "rodovia": "BA-001",
       "territorio_identidade": "Costa do Dendê",
       "trecho_cidade": "Valença",
       "categoria": "Tráfego Intenso",
-      "severidade": "Média",
-      "situacao_detalhada": "Aumento de fluxo de veículos de turismo.",
-      "diretriz_motorista": "Atenção a pedestres e ciclistas nos perímetros urbanos."
+      "severidade": "Baixa",
+      "situacao_detalhada": "Fluxo de veículos de turismo e carga.",
+      "diretriz_motorista": "Atenção a pedestres e ciclistas em áreas urbanas."
     },
     {
       "rodovia": "BA-052",
@@ -411,8 +411,8 @@
       "trecho_cidade": "Irecê",
       "categoria": "Clima",
       "severidade": "Baixa",
-      "situacao_detalhada": "Calor intenso, visibilidade excelente.",
-      "diretriz_motorista": "Manter ar condicionado em funcionamento para conforto."
+      "situacao_detalhada": "Calor intenso exigindo atenção à fadiga.",
+      "diretriz_motorista": "Realizar pausas para hidratação e descanso."
     },
     {
       "rodovia": "BA-093",
@@ -420,8 +420,26 @@
       "trecho_cidade": "Camaçari",
       "categoria": "Tráfego Intenso",
       "severidade": "Média",
-      "situacao_detalhada": "Fluxo intenso de veículos industriais.",
-      "diretriz_motorista": "Evitar ultrapassagens em trechos de pista simples."
+      "situacao_detalhada": "Fluxo industrial intenso nos horários de pico.",
+      "diretriz_motorista": "Atenção a manobras de entrada e saída de veículos pesados."
+    },
+    {
+      "rodovia": "BA-099",
+      "territorio_identidade": "Metropolitano de Salvador",
+      "trecho_cidade": "Salvador - Litoral Norte",
+      "categoria": "Tráfego Intenso",
+      "severidade": "Baixa",
+      "situacao_detalhada": "Fluxo de veículos de passeio e carga leve.",
+      "diretriz_motorista": "Respeitar limites de velocidade da via."
+    },
+    {
+      "rodovia": "BR-101",
+      "territorio_identidade": "Recôncavo",
+      "trecho_cidade": "Santo Antônio de Jesus",
+      "categoria": "Tráfego Intenso",
+      "severidade": "Média",
+      "situacao_detalhada": "Tráfego pesado em trecho de pista simples.",
+      "diretriz_motorista": "Evitar ultrapassagens em locais proibidos."
     }
   ]
 }
