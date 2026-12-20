@@ -225,46 +225,49 @@ def agora_bahia() -> datetime:
 
 
 def buscar_temperaturas_bahia() -> list:
-    """Consulta temperatura atual, chuva e vento real das 24 cidades em uma única chamada rápida via Open-Meteo."""
-    lats = ",".join(str(c["lat"]) for c in CIDADES_MONITORADAS)
-    lons = ",".join(str(c["lon"]) for c in CIDADES_MONITORADAS)
-    url = (
-        f"https://api.open-meteo.com/v1/forecast?"
-        f"latitude={lats}&longitude={lons}&current=temperature_2m,precipitation,wind_speed_10m"
-    )
-    dados_clima = []
-    try:
-        respostas = requests.get(url, timeout=15).json()
-        if not isinstance(respostas, list):
-            respostas = [respostas]
+  """Consulta temperatura atual, máxima do dia, chuva e vento das 24 cidades via Open-Meteo."""
+  lats = ",".join(str(c["lat"]) for c in CIDADES_MONITORADAS)
+  lons = ",".join(str(c["lon"]) for c in CIDADES_MONITORADAS)
+  url = (
+      "https://api.open-meteo.com/v1/forecast?"
+      f"latitude={lats}&longitude={lons}"
+      "&current=temperature_2m,precipitation,wind_speed_10m"
+      "&daily=temperature_2m_max"
+      "&timezone=America%2FBahia"
+      "&forecast_days=1"
+  )
+  dados_clima = []
+  resp_http = requests.get(url, timeout=20)
+  resp_http.raise_for_status()
+  respostas = resp_http.json()
 
-        for item, resp in zip(CIDADES_MONITORADAS, respostas):
-            atual = resp.get("current", {})
-            dados_clima.append({
-                "cidade": item["cidade"],
-                "macrorregiao": item["macrorregiao"],
-                "territorio_identidade": item["territorio_identidade"],
-                "rodovia_principal": item["rodovia_principal"],
-                "latitude": item["lat"],
-                "longitude": item["lon"],
-                "temperatura_c": atual.get("temperature_2m", 28.0),
-                "chuva_mm": atual.get("precipitation", 0.0),
-                "vento_kmh": atual.get("wind_speed_10m", 10.0),
-            })
-    except Exception:
-        for item in CIDADES_MONITORADAS:
-            dados_clima.append({
-                "cidade": item["cidade"],
-                "macrorregiao": item["macrorregiao"],
-                "territorio_identidade": item["territorio_identidade"],
-                "rodovia_principal": item["rodovia_principal"],
-                "latitude": item["lat"],
-                "longitude": item["lon"],
-                "temperatura_c": 28.0,
-                "chuva_mm": 0.0,
-                "vento_kmh": 10.0,
-            })
-    return dados_clima
+  if not isinstance(respostas, list):
+    respostas = [respostas]
+
+  for item, resp in zip(CIDADES_MONITORADAS, respostas):
+    atual = resp.get("current", {})
+    diario = resp.get("daily", {})
+    max_lista = diario.get("temperature_2m_max", [None])
+    temp_atual = atual.get("temperature_2m")
+    temp_max = max_lista[0] if max_lista else temp_atual
+
+    dados_clima.append({
+        "cidade": item["cidade"],
+        "macrorregiao": item["macrorregiao"],
+        "territorio_identidade": item["territorio_identidade"],
+        "rodovia_principal": item["rodovia_principal"],
+        "latitude": item["lat"],
+        "longitude": item["lon"],
+        "temperatura_c": (
+            round(float(temp_atual), 1) if temp_atual is not None else None
+        ),
+        "temperatura_max_c": (
+            round(float(temp_max), 1) if temp_max is not None else None
+        ),
+        "chuva_mm": atual.get("precipitation", 0.0),
+        "vento_kmh": atual.get("wind_speed_10m", 10.0),
+    })
+  return dados_clima
 
 
 def buscar_noticias_bahia() -> str:
@@ -358,7 +361,22 @@ def gerar_json_powerbi(clima_cidades: list, noticias_brutas: str) -> dict:
                 config=types.GenerateContentConfig(temperature=0.2),
             )
             texto_limpo = response.text.strip().replace("```json", "").replace("```", "").strip()
-            return json.loads(texto_limpo)
+            dados_gerados = json.loads(texto_limpo)
+
+            # Blindagem: mantém os dados numéricos REAIS da API (sem deixar a IA alterar)
+            mapa_clima = {c["cidade"]: c for c in clima_cidades}
+            for row in dados_gerados.get("cidades_mapa_calor", []):
+                nome = row.get("cidade")
+                if nome in mapa_clima:
+                    real = mapa_clima[nome]
+                    row["latitude"] = real["latitude"]
+                    row["longitude"] = real["longitude"]
+                    row["temperatura_c"] = real["temperatura_c"]
+                    row["temperatura_max_c"] = real["temperatura_max_c"]
+                    row["chuva_mm"] = real["chuva_mm"]
+                    row["vento_kmh"] = real["vento_kmh"]
+
+            return dados_gerados
         except Exception:
             time.sleep(2)
 
