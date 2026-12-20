@@ -1,0 +1,8 @@
+# Chaves e senhas locais (nunca enviar ao GitHub)
+.env
+
+# Logs gerados na máquina local
+log_envios.txt
+
+# Configurações pessoais do VS Code
+.vscode/

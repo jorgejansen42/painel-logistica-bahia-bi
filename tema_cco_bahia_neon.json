@@ -1,0 +1,179 @@
+{
+  "name": "CCO Logística Bahia - Neon Fluorescente",
+  "dataColors": [
+    "#00F3FF",
+    "#FBBF24",
+    "#FF2A6D",
+    "#34D399",
+    "#38BDF8",
+    "#FB923C",
+    "#A78BFA",
+    "#2DD4BF"
+  ],
+  "background": "#090D16",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#00F3FF",
+  "good": "#34D399",
+  "neutral": "#FBBF24",
+  "bad": "#FF2A6D",
+  "maximum": "#FF2A6D",
+  "center": "#FBBF24",
+  "minimum": "#00F3FF",
+  "null": "#334155",
+  "textClasses": {
+    "callout": {
+      "fontSize": 26,
+      "fontFace": "Segoe UI Bold",
+      "color": "#FFFFFF"
+    },
+    "title": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#FFFFFF"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#94A3B8"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#E2E8F0"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#0F172A" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#1E293B" } },
+            "radius": 12
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#090D16" } },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": { "solid": { "color": "#05070C" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "fill": [
+          {
+            "show": true,
+            "fillColor": { "solid": { "color": "#0284C7" } },
+            "transparency": 25
+          }
+        ],
+        "outline": [
+          {
+            "show": true,
+            "lineColor": { "solid": { "color": "#00F3FF" } },
+            "weight": 2
+          }
+        ],
+        "value": [
+          {
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "fontSize": 25,
+            "fontFamily": "Segoe UI Bold"
+          }
+        ],
+        "label": [
+          {
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [
+          {
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "background": { "solid": { "color": "#1E293B" } },
+            "outlineColor": { "solid": { "color": "#00F3FF" } },
+            "outlineWeight": 1
+          }
+        ]
+      }
+    },
+    "map": {
+      "*": {
+        "mapStyles": [
+          {
+            "mapTheme": "canvasDark"
+          }
+        ],
+        "heatMap": [
+          {
+            "show": true,
+            "radius": 28,
+            "opacity": 80
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontal": true,
+            "gridHorizontalColor": { "solid": { "color": "#1E293B" } },
+            "rowPadding": 6
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#00F3FF" } },
+            "backColor": { "solid": { "color": "#090D16" } },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "values": [
+          {
+            "fontColorPrimary": { "solid": { "color": "#F8FAFC" } },
+            "backColorPrimary": { "solid": { "color": "#0F172A" } },
+            "fontColorSecondary": { "solid": { "color": "#E2E8F0" } },
+            "backColorSecondary": { "solid": { "color": "#131C31" } },
+            "fontSize": 10,
+            "wordWrap": true
+          }
+        ]
+      }
+    }
+  }
+}
