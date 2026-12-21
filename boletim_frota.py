@@ -93,18 +93,13 @@ def gerar_boletim_rodovias() -> str:
     - 2 a 3 ações práticas curtas (ex: rotas de desvio, janelas de horário a evitar, cuidado em passagens molhadas).
     """
 
-    # Descobre os modelos ativos na sua chave API
-    modelos_candidatos = []
-    try:
-        for m in client.models.list():
-            nome = m.name.replace("models/", "")
-            if ("gemini" in nome or "gemma" in nome) and "embedding" not in nome and "vision" not in nome:
-                modelos_candidatos.append(nome)
-    except Exception:
-        modelos_candidatos = ["gemini-flash-latest", "gemini-pro-latest", "gemma-3-27b-it"]
-
-    # Prioriza modelos Flash e Gemma (cotas gratuitas maiores)
-    modelos_candidatos.sort(key=lambda x: (0 if "flash" in x else (1 if "gemma" in x else 2)))
+   # Prioriza modelos Flash Lite (500 RPD) e Gemma 4 (14.4K RPD) com maior cota gratuita
+    modelos_candidatos = [
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite",
+        "gemma-4-26b",
+        "gemma-4-31b",
+    ]
 
     for modelo in modelos_candidatos:
         try:
