@@ -2,8 +2,8 @@ name: Boletim Diario Rodovias Bahia
 
 on:
   schedule:
-    # 09:00 UTC até 23:00 UTC = 06:00 às 20:00 no horário da Bahia (UTC-3)
-    - cron: '0 9-23 * * *'
+    # 16:00 UTC = 13:00 no horário da Bahia (UTC-3)
+    - cron: '0 16 * * *'
   workflow_dispatch:
 
 jobs:
