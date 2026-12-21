@@ -1,5 +1,3 @@
-## https://api.telegram.org/bot9224945778:AAHYt22sT5uG-rkLY9rldMy1bWZ5EBYmPQQ/getUpdates
-
 import os
 import time
 import urllib.parse
